@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title">
+  <title id="title">ParticleCue Studio</title>
+  <rect width="1000" height="1000" fill="#0752A2"/>
+  <path id="keyframe" fill="#FFCC3F" d="M 466,218 L 754,506 466,794 178,506 Z"/>
+  <path id="keyframe-facet" fill="#E88B0B" d="M 595,347 L 754,506 466,794 322,650 Z"/>
+  <path id="particle-trail" fill="#FFF7DE" d="M 155,830 C 96,783 115,702 192,638 C 292,555 468,543 564,523 C 716,491 844,411 855,257 C 890,328 874,429 799,502 C 698,603 559,598 412,635 C 260,669 116,749 155,830 Z"/>
+  <path id="near-particle" fill="#67E7FA" d="M 789,212 L 835,258 789,304 743,258 Z"/>
+  <path id="far-particle" fill="#67E7FA" d="M 854,158 L 885,189 854,220 823,189 Z"/>
+</svg>
