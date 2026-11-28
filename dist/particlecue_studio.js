@@ -15553,17 +15553,19 @@ const ParticleCueMenus = (() => {
 const cleanup = [];
 
 Plugin.register('particlecue_studio', {
-    title: Locale.t('plugin_title'),
+    title: 'ParticleCue Studio',
     author: 'kltyton',
-    description: Locale.t('plugin_desc'),
+    description: 'Unified Blockbench particle authoring for Snowstorm/Bedrock, LumenFX JSON, Unity/Niagara overrides, Photon .fx, and KBR 3D particles with portable project sharing and AnimCue/PAL integration.',
     icon: 'icon.png',
-    tags: ['Minecraft: Bedrock Edition', 'Minecraft: Java Edition', 'Animation', 'Tools'],
-    version: '1.0.0',
+    tags: ['Minecraft: Java Edition', 'Minecraft: Bedrock Edition', 'Animation'],
+    version: '1.0.1',
     min_version: '5.0.0',
     variant: 'desktop',
     await_loading: true,
     creation_date: '2026/11/27',
+    website: 'https://github.com/kltyton/ParticleCue-Studio/wiki',
     repository: 'https://github.com/kltyton/ParticleCue-Studio',
+    bug_tracker: 'https://github.com/kltyton/ParticleCue-Studio/issues',
     onload() {
         // Register all supported particle format adapters
         PhotonFxAdapter.registerFormat();
@@ -15580,7 +15582,7 @@ Plugin.register('particlecue_studio', {
 
         // Expose structured public API for AnimCue/PAL interop and automated verification
         globalThis.ParticleCueStudio = {
-            version: '1.0.0',
+            version: '1.0.1',
             Platform,
             FormatRegistry,
             SnowstormParser,
