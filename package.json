@@ -1,12 +1,13 @@
 {
   "name": "particlecue-studio",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "private": true,
-  "description": "Blockbench desktop plugin for authoring, sharing, relinking, and previewing particles across Snowstorm/Bedrock, LumenFX, Photon, Shuriken, Niagara, and KBR 3D.",
+  "description": "Blockbench desktop plugin for authoring, sharing, relinking, live-syncing, and previewing particles across Snowstorm/Bedrock, LumenFX, Photon, Effekseer (.efkefc), Unity Shuriken, UE5 Niagara (.uasset), Vibrant Visuals (.texture_set.json), and KBR 3D.",
   "license": "LGPL-3.0-or-later",
   "scripts": {
     "build": "node build.cjs",
-    "check": "node build.cjs && node --check dist/particlecue_studio.js"
+    "test": "node test/studio_adapters.test.cjs",
+    "check": "node build.cjs && node --check dist/particlecue_studio.js && node test/studio_adapters.test.cjs"
   },
   "repository": {
     "type": "git",

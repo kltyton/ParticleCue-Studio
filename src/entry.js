@@ -3,10 +3,10 @@ const cleanup = [];
 Plugin.register('particlecue_studio', {
     title: 'ParticleCue Studio',
     author: 'kltyton',
-    description: 'Unified Blockbench particle authoring for Snowstorm/Bedrock, LumenFX JSON, Unity/Niagara overrides, Photon .fx, and KBR 3D particles with portable project sharing and AnimCue/PAL integration.',
+    description: 'Unified Blockbench particle authoring for Snowstorm/Bedrock, LumenFX JSON, Effekseer (.efkefc/.efk), Unity/Niagara (.uasset), Vibrant Visuals (.texture_set.json), Photon .fx, and KBR 3D particles with live MC resourcepack sync and AnimCue/PAL integration.',
     icon: 'icon.png',
     tags: ['Minecraft: Java Edition', 'Minecraft: Bedrock Edition', 'Animation'],
-    version: '1.0.1',
+    version: '1.1.0',
     min_version: '5.0.0',
     variant: 'desktop',
     await_loading: true,
@@ -16,6 +16,9 @@ Plugin.register('particlecue_studio', {
     bug_tracker: 'https://github.com/kltyton/ParticleCue-Studio/issues',
     onload() {
         // Register all supported particle format adapters
+        EffekseerAdapter.registerFormat();
+        UnrealUAssetAdapter.registerFormat();
+        VibrantTextureSetAdapter.registerFormat();
         PhotonFxAdapter.registerFormat();
         KbrModelSchema.registerFormat();
         LumenFxSchema.registerFormat();
@@ -30,7 +33,7 @@ Plugin.register('particlecue_studio', {
 
         // Expose structured public API for AnimCue/PAL interop and automated verification
         globalThis.ParticleCueStudio = {
-            version: '1.0.1',
+            version: '1.1.0',
             Platform,
             FormatRegistry,
             SnowstormParser,
@@ -40,6 +43,10 @@ Plugin.register('particlecue_studio', {
             LumenFxPreview,
             EngineOverride,
             PhotonFxAdapter,
+            EffekseerAdapter,
+            UnrealUAssetAdapter,
+            VibrantTextureSetAdapter,
+            MinecraftLiveSync,
             KbrModelSchema,
             Kbr3dPreview,
             AnimCueBridge,
@@ -72,6 +79,9 @@ Plugin.register('particlecue_studio', {
         KeyframeStore.uninstallHooks();
         SnowstormPreview.uninstallHooks();
         PalBridge.uninstallListeners();
+        FormatRegistry.unregister('effekseer_efkefc');
+        FormatRegistry.unregister('unreal_uasset');
+        FormatRegistry.unregister('vibrant_texture_set');
         FormatRegistry.unregister('photon_fx');
         FormatRegistry.unregister('kbr_3d_particle');
         FormatRegistry.unregister('lumenfx_json');

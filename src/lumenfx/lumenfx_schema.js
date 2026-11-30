@@ -38,7 +38,8 @@ const LumenFxSchema = (() => {
 
     function detectOriginKind(json) {
         if (!json || typeof json !== 'object') return 'lumenfx_native';
-        if (json.niagara && typeof json.niagara === 'object') return 'ue_niagara';
+        if (json.effekseer_metadata && typeof json.effekseer_metadata === 'object') return 'effekseer';
+        if ((json.niagara && typeof json.niagara === 'object') || (json.unreal_metadata && typeof json.unreal_metadata === 'object')) return 'ue_niagara';
         const emitters = Array.isArray(json.emitters) ? json.emitters : [];
         for (const em of emitters) {
             if (!em || typeof em !== 'object') continue;
