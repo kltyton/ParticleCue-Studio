@@ -4,7 +4,7 @@
 
 ## 1. Photon-Style Emitter & Module Inspector
 
-ParticleCue Studio targets the complete **[LumenFX 0.3.3](https://github.com/kltyton/LumenFX) JSON v1** contract:
+ParticleCue Studio targets the complete **[LumenFX 0.4.0](https://github.com/kltyton/LumenFX) JSON v1** contract:
 
 - **4 Renderers**: `sprite` (atlas cols/rows), `ribbon` (subdivisions, UV stretch, head attach), `beam` (length, segments, noise, `beam_end` target locator), and `mesh` (`.lfmesh` binary decoding).
 - **Multi-Emitter Management**: Add, duplicate, and delete emitters inline via the emitter pill strip.

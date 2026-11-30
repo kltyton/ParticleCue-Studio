@@ -4,7 +4,7 @@
 
 ## 1. Photon 风格发射器与模块检查器
 
-ParticleCue Studio 完整对齐 **[LumenFX 0.3.3](https://github.com/kltyton/LumenFX) JSON v1** 资产契约：
+ParticleCue Studio 完整对齐 **[LumenFX 0.4.0](https://github.com/kltyton/LumenFX) JSON v1** 资产契约：
 
 - **四种渲染器**：`sprite`（支持图集行列）、`ribbon`（细分、UV 拉伸、头部吸附）、`beam`（光束长度、分段、噪声与 `beam_end` 目标定位点）、`mesh`（原生二进制 `.lfmesh` 编解码）。
 - **多发射器管理**：顶部胶囊条一键新增、复制与删除发射器。

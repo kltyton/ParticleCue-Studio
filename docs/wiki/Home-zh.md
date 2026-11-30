@@ -2,7 +2,7 @@
 
 [English](Home) · [项目仓库](https://github.com/kltyton/ParticleCue-Studio) · [发行版下载](https://github.com/kltyton/ParticleCue-Studio/releases)
 
-欢迎查阅 **ParticleCue Studio（粒子编排工作台）** 中文文档。本插件面向 Blockbench 桌面端（`5.2.0+`），一站式覆盖 **LumenFX JSON v1**、**Photon `.fx`**、**Snowstorm / 基岩粒子**、**KBR 3D 模型粒子** 与 **Unity Shuriken / UE Niagara 导出资产** 的可视化编辑、视口实时预览与跨机器可携带分享。
+欢迎查阅 **ParticleCue Studio（粒子编排工作台 `1.1.0`）** 中文文档。本插件面向 Blockbench 桌面端（`5.0.0+`），一站式覆盖 **LumenFX JSON v1（`0.4.0`）**、**Effekseer（`.efkefc` / `.efk`）**、**Unreal Engine 5 Niagara（`.uasset`）**、**Vibrant Visuals（`.texture_set.json`）**、**Photon `.fx`**、**Snowstorm / 基岩粒子**、**KBR 3D 模型粒子** 与 **Unity Shuriken / UE Niagara 导出资产** 的可视化编辑、MC 实时资源包同步、视口实时预览与跨机器可携带分享。
 
 ![Blockbench 中的轨道等离子光束与发射器检查器](https://raw.githubusercontent.com/kltyton/ParticleCue-Studio/main/docs/images/emitter-inspector.png)
 

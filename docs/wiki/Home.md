@@ -2,7 +2,7 @@
 
 [简体中文](Home-zh) · [Repository](https://github.com/kltyton/ParticleCue-Studio) · [Releases](https://github.com/kltyton/ParticleCue-Studio/releases)
 
-Welcome to the **ParticleCue Studio** documentation. ParticleCue Studio is a Blockbench Desktop plugin (`5.2.0+`) for creating, editing, previewing, relinking, and sharing Minecraft VFX across **LumenFX JSON v1**, **Photon `.fx`**, **Bedrock / Snowstorm**, **KBR 3D**, and **Unity Shuriken / UE Niagara** exported assets.
+Welcome to the **ParticleCue Studio (`1.1.0`)** documentation. ParticleCue Studio is a Blockbench Desktop plugin (`5.0.0+`) for creating, editing, live-syncing, previewing, relinking, and sharing Minecraft VFX across **LumenFX JSON v1 (`0.4.0`)**, **Effekseer (`.efkefc` / `.efk`)**, **Unreal Engine 5 Niagara (`.uasset`)**, **Vibrant Visuals (`.texture_set.json`)**, **Photon `.fx`**, **Bedrock / Snowstorm**, **KBR 3D**, and **Unity Shuriken / UE Niagara** exported assets.
 
 ![Orbital Plasma Beam and Emitter Inspector](https://raw.githubusercontent.com/kltyton/ParticleCue-Studio/main/docs/images/emitter-inspector.png)
 

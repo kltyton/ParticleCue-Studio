@@ -22,7 +22,19 @@ ParticleCue Studio 在保留标准 `.particle.json` 无损读写的前提下，�
 - 覆盖全部四种模型变体（`geckolib`、`geometry`、`poly_mesh`、`hardcode`）、四种材质（`solid`、`cutout`、`cutout_mipped`、`translucent`）及 `double_sided` 双面渲染。
 - **即时缓存刷新与格式不匹配提示**：在面板修改模型类型、材质或双面开关会立刻刷新视口；若当前几何体 JSON 格式与所选类型冲突（例如对 GeckoLib 的 `minecraft:geometry` 模型选择原版 `geometry`），面板将明确展示 **Model Variant Mismatch** 警告说明原因。
 
-## 4. Unity Shuriken 与 UE Niagara 导出资产
+## 4. Unity Shuriken 与 UE5 Niagara（`.uasset` 及导出资产）
 
-- 直接导入由 LumenFX Unity UPM 插件或 UE5 插件导出的特效资产进行实时预览与无损参数覆盖回写。
+- 支持通过内置 `UnrealUAssetAdapter` 直接导入解析 UE5 `.uasset` Niagara 资源，或导入由 LumenFX Unity UPM / UE5 插件导出的特效资产进行实时预览与无损参数覆盖回写。
 - 写回时完整保留未知扩展字段、已编译着色器/VectorVM 程序与 `.lfsc` / `.lfvf` 模拟缓存引用。
+
+## 5. Effekseer（`.efkefc` / `.efk`）
+
+- 内置 `EffekseerAdapter` 直接在 Blockbench 中解析 Effekseer `.efkefc` 打包文件与旧版 `.efk` 二进制特效，提供预览并支持转换为 LumenFX JSON v1 供 LumenFX `0.4.0+` 播放。
+
+## 6. Vibrant Visuals（`.texture_set.json`）
+
+- 内置 `VibrantTextureSetAdapter` 支持读写与预览基岩版 / Minecraft Vibrant Visuals `.texture_set.json` PBR 纹理集定义（`color`、`metalness_emissive_roughness`、`normal` 与 `heightmap`）。
+
+## 7. Minecraft 实时资源包同步（Live Sync）
+
+- 配置目标 Minecraft 资源包目录与命名空间（默认 `lumenfx_studio`）后，自动生成 `pack.mcmeta` 并将当前编辑的 LumenFX 特效 JSON 同步写入 `assets/<namespace>/lumenfx/effects/<path>.json`，在游戏内按 `F3+T` 即可即时重载查看效果。

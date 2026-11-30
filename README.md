@@ -16,7 +16,7 @@
 
 **ParticleCue Studio** is a Blockbench desktop plugin (`5.2.0+`) for authoring, previewing, editing, relinking, and sharing Minecraft particle effects directly inside Blockbench's 3D viewport and animation timeline.
 
-It brings together **LumenFX JSON v1**, **Photon `.fx` (lossless GZIP NBT)**, **Bedrock / Snowstorm `.particle.json`**, **KBR 3D Model Particles**, and **Unity Shuriken / Unreal Engine Niagara exported asset overrides**, while fixing native Wintersky preview issues and solving cross-machine broken particle links (e.g. `Q:\` paths).
+It brings together **LumenFX JSON v1**, **Effekseer (`.efkefc` / `.efk`)**, **Unreal Engine 5 Niagara (`.uasset`)**, **Vibrant Visuals (`.texture_set.json`)**, **Photon `.fx` (lossless GZIP NBT)**, **Bedrock / Snowstorm `.particle.json`**, **KBR 3D Model Particles**, and **Unity Shuriken / UE Niagara exported asset overrides**, with **Live MC Resourcepack Sync**, native Wintersky preview fixes, and cross-machine broken-link recovery (e.g. `Q:\` paths).
 
 ![Orbital Plasma Beam and Photon-Style Emitter Inspector in Blockbench](docs/images/emitter-inspector.png)
 
@@ -26,7 +26,7 @@ It brings together **LumenFX JSON v1**, **Photon `.fx` (lossless GZIP NBT)**, **
 <tr>
 <td width="50%">
 <img src="docs/images/overview-lumenfx.png" alt="LumenFX Arcane Prism Ribbons in Blockbench" /><br/>
-<strong>Live LumenFX 0.3.3 Viewport Preview</strong><br/>
+<strong>Live LumenFX 0.4.0 Viewport Preview</strong><br/>
 Real-time Sprite, Ribbon, Beam, 3D <code>.lfmesh</code>, custom GLSL <code>.fsh</code> shaders, lights, volumes, decals, and collision directly inside Blockbench.
 </td>
 <td width="50%">
@@ -53,11 +53,13 @@ Distinguishes same-name locators across multiple AnimCue actors, tracks PAL bent
 
 | Format | Capabilities |
 | :--- | :--- |
-| **[LumenFX](https://github.com/kltyton/LumenFX) JSON v1** | Full authoring, Photon-style Emitter/Module Inspector (`sprite`, `ribbon`, `beam`, `mesh`), interactive Curve & RGBA Gradient editors, KilaMaterial 6-module composer, KilaGraph visual shader editor, `.lfmesh` decoding, custom `.fsh` WebGL2 compilation, and `pre_effect_script` directives. |
+| **[LumenFX](https://github.com/kltyton/LumenFX) JSON v1** | Full authoring, Photon-style Emitter/Module Inspector (`sprite`, `ribbon`, `beam`, `mesh`), interactive Curve & RGBA Gradient editors, KilaMaterial 6-module composer, KilaGraph visual shader editor, `.lfmesh` decoding, custom `.fsh` WebGL2 compilation, Live MC Resourcepack Sync, and `pre_effect_script` directives. |
+| **Effekseer (`.efkefc` / `.efk`)** | Pure-JS package & binary effect inspection, preview, and conversion to LumenFX JSON v1. |
+| **UE5 Niagara (`.uasset`) & Unity Shuriken** | Direct UE5 `.uasset` inspection/import alongside live preview and non-destructive parameter overrides for LumenFX-exported Shuriken / Niagara assets (preserving compiled programs and `.lfsc` / `.lfvf` references). |
+| **Vibrant Visuals (`.texture_set.json`)** | Author, inspect, and preview PBR texture sets (color, MER, normal/heightmap) for Vibrant Visuals workflows. |
 | **Photon `.fx`** | Zero-dependency lossless GZIP Minecraft NBT reader/writer: create from template, edit emitters/rates/colors/blend modes, preserve all unknown compounds & arrays, and preview live. |
 | **Bedrock / Snowstorm (`.particle.json`)** | Visual parameter editor with lossless write-back plus comprehensive Wintersky preview fixes (4 blend/depth modes, Flipbook UV/FPS, all Billboard modes, Molang curves, `pre_effect_script` order, and bit-for-bit deterministic backwards timeline scrubbing). |
 | **KBR 3D Particles** | Supports `particle_definitions/*.json` & `particle_models/*.json` (`geckolib`, `geometry`, `poly_mesh`, `hardcode`), live material/double-sided/variant switching with format-mismatch diagnostics, and resource-pack export. |
-| **Unity Shuriken / UE Niagara Exports** | Import, preview, and apply non-destructive parameter overrides to LumenFX-exported Shuriken / Niagara assets while preserving unknown fields, compiled programs, and `.lfsc` / `.lfvf` references. |
 
 ## Portable Sharing & Broken-Link Recovery
 

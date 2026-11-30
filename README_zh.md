@@ -14,7 +14,7 @@
 
 ---
 
-**ParticleCue Studio** 是一款面向 Blockbench 桌面端（`5.2.0+`）的多格式粒子特效编辑器与工程携带工具。你可以在 Blockbench 原生模型视口与动画时间轴内直接新建、编辑、实时预览并分享 **LumenFX JSON v1**、**Photon `.fx`（无损 GZIP NBT）**、**Snowstorm / 基岩版 `.particle.json`**、**KBR 3D 模型粒子** 以及 **Unity Shuriken / UE Niagara 导出资产**，同时系统性修复 Blockbench 原生暴雪粒子显示与跨机器断链痛点。
+**ParticleCue Studio** 是一款面向 Blockbench 桌面端（`5.2.0+`）的多格式粒子特效编辑器与工程携带工具。你可以在 Blockbench 原生模型视口与动画时间轴内直接新建、编辑、实时同步、预览并分享 **LumenFX JSON v1**、**Effekseer（`.efkefc` / `.efk`）**、**UE5 Niagara（`.uasset`）**、**Vibrant Visuals（`.texture_set.json`）**、**Photon `.fx`（无损 GZIP NBT）**、**Snowstorm / 基岩版 `.particle.json`**、**KBR 3D 模型粒子** 以及 **Unity Shuriken / UE Niagara 导出资产**，同时提供 **Minecraft 实时资源包同步**，系统性修复 Blockbench 原生暴雪粒子显示与跨机器断链痛点。
 
 ![Blockbench 中的轨道等离子光束与 Photon 风格发射器检查器](docs/images/emitter-inspector.png)
 
@@ -24,7 +24,7 @@
 <tr>
 <td width="50%">
 <img src="docs/images/overview-lumenfx.png" alt="Blockbench 中实时渲染 LumenFX 奥术法阵与螺旋丝带" /><br/>
-<strong>LumenFX 0.3.3 实时视口渲染</strong><br/>
+<strong>LumenFX 0.4.0 实时视口渲染</strong><br/>
 在 Blockbench 视口内直接实时渲染 Sprite、Ribbon、Beam、3D <code>.lfmesh</code> 网格、自定义 GLSL <code>.fsh</code> 着色器、光源、体积雾、贴花与碰撞。
 </td>
 <td width="50%">
@@ -51,11 +51,13 @@
 
 | 格式 | 核心能力 |
 | :--- | :--- |
-| **[LumenFX](https://github.com/kltyton/LumenFX) 原生 JSON v1** | 从零创作与实时编辑：Photon 风格发射器/模块检查器（`sprite` / `ribbon` / `beam` / `mesh`）、交互式曲线与 RGBA 渐变编辑器、KilaMaterial 六模块材质合成、KilaGraph 节点图着色器、`.lfmesh` 网格解码、自定义 `.fsh` 编译及 `pre_effect_script` 指令解析。 |
+| **[LumenFX](https://github.com/kltyton/LumenFX) 原生 JSON v1** | 从零创作与实时编辑：Photon 风格发射器/模块检查器（`sprite` / `ribbon` / `beam` / `mesh`）、交互式曲线与 RGBA 渐变编辑器、KilaMaterial 六模块材质合成、KilaGraph 节点图着色器、`.lfmesh` 网格解码、自定义 `.fsh` 编译、MC 实时资源包同步及 `pre_effect_script` 指令解析。 |
+| **Effekseer（`.efkefc` / `.efk`）** | 纯 JS 解析、视口预览与一键转换为 LumenFX JSON v1。 |
+| **UE5 Niagara（`.uasset`）与 Unity Shuriken** | 支持直接导入解析 UE5 `.uasset`，并可对 LumenFX Unity/UE 插件导出的特效资产做实时预览与无损参数覆盖回写（完整保留已编译程序及 `.lfsc` / `.lfvf` 引用）。 |
+| **Vibrant Visuals（`.texture_set.json`）** | 支持 PBR 纹理集（Color、MER、Normal/Heightmap）的编辑、校验与预览。 |
 | **Photon `.fx`** | 零依赖无损 GZIP Minecraft NBT 读写器：支持新建、修改名称/速率/混合/颜色等参数，完整保留所有未知 NBT 复合节点与数组，并实时映射预览。 |
 | **Snowstorm / Bedrock（`.particle.json`）** | 可视化表单无损编辑 + 系统修复原生 Wintersky 预览缺陷：4 种混合与深度写入模式、Flipbook UV/FPS 钳位、全部 Billboard 朝向、Molang 曲线与 `pre_effect_script` 时序，以及**逐像素确定性的时间轴暂停回拖**。 |
 | **KBR 3D 粒子** | 完整读写 `particle_definitions/*.json` 与 `particle_models/*.json`（`geckolib` / `geometry` / `poly_mesh` / `hardcode`），实时切换材质、双面渲染与模型类型（不匹配时明确提示格式原因），支持完整资源包导出。 |
-| **Unity Shuriken / UE Niagara 导出资产** | 导入并预览 LumenFX Unity/UE 插件导出的特效资产，在 Blockbench 内做无损参数覆盖回写，完整保留未知字段、已编译着色器程序及 `.lfsc` / `.lfvf` 引用。 |
 
 ## 跨机器可携带工程与断链修复（告别 `Q:\` 断链）
 
